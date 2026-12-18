@@ -8,7 +8,6 @@ from pathlib import Path
 from typing import Any
 
 from flask import Flask, Response, jsonify, render_template, request, send_file
-
 from winforge_service import (
     WinForgeRunner,
     is_safe_rule_id,
