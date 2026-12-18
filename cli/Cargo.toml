@@ -1,0 +1,25 @@
+[package]
+name = "winforge"
+version = "1.1.0"
+edition = "2021"
+description = "Universal zero-dependency Windows 10/11 optimization persistence auditor, focus watchdog, and PC blueprint CLI"
+license = "MIT"
+
+[lib]
+name = "winforge"
+path = "src/lib.rs"
+
+[[bin]]
+name = "winforge"
+path = "src/main.rs"
+
+[[bin]]
+name = "WinForge_GUI"
+path = "src/bin/winforge_gui.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
