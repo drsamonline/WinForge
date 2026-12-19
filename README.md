@@ -52,6 +52,12 @@ flowchart LR
 ### 1. Build Locally
 ```powershell
 # Compile release winforge.exe & WinForge_GUI.exe into dist/WinForge_Control_Center
+
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="WinForge: Offline-first, open source - no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
 .\scripts\build_release.ps1 -OutDir dist
 
 # Set up Flask GUI virtualenv cleanly
