@@ -55,7 +55,7 @@ flowchart LR
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="WinForge: Offline-first, open source - no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="WinForge: Universal Hardware-Adaptive Rust CLI + Zero-Console Windows 10/11 Flask GUI Auto-detects CPU, GPU, SSD/HDD, RAM tier &amp; laptop/desktop profile on any PC to apply reversible tweaks, Focus Mode, Snapshot Rollback, and portable PC Blueprints." width="100%">
 </p>
 <!-- visual:end -->
 .\scripts\build_release.ps1 -OutDir dist
